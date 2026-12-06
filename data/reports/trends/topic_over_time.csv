@@ -1,91 +1,92 @@
 ﻿week,dominant_topic_label,posts
-2026-08-31,"T0: time, agent, think, new",260
-2026-08-31,"T5: business, help, build, right",29
-2026-08-31,"T3: course, engineer, hi, youtube",7
-2026-08-31,"T1: clear, wish, understandable, clear understandable",4
-2026-08-31,"T2: free, free praise, praise, paid",2
-2026-08-31,"T4: chat, gpt, chat gpt, claude",2
-2026-09-07,"T0: time, agent, think, new",1963
-2026-09-07,"T5: business, help, build, right",487
-2026-09-07,"T4: chat, gpt, chat gpt, claude",124
-2026-09-07,"T2: free, free praise, praise, paid",80
-2026-09-07,"T3: course, engineer, hi, youtube",80
-2026-09-07,"T1: clear, wish, understandable, clear understandable",61
-2026-09-07,"T6: explaining, smart, crisp, smart explaining",51
-2026-09-14,"T0: time, agent, think, new",2419
-2026-09-14,"T5: business, help, build, right",809
-2026-09-14,"T4: chat, gpt, chat gpt, claude",102
-2026-09-14,"T3: course, engineer, hi, youtube",79
-2026-09-14,"T2: free, free praise, praise, paid",73
-2026-09-14,"T1: clear, wish, understandable, clear understandable",50
-2026-09-14,"T6: explaining, smart, crisp, smart explaining",20
-2026-09-21,"T0: time, agent, think, new",1293
-2026-09-21,"T5: business, help, build, right",163
-2026-09-21,"T3: course, engineer, hi, youtube",47
-2026-09-21,"T2: free, free praise, praise, paid",44
-2026-09-21,"T4: chat, gpt, chat gpt, claude",42
+2026-09-07,"T0: time, agent, think, new",466
+2026-09-07,"T5: business, help, build, right",179
+2026-09-07,"T4: chat, gpt, chat gpt, claude",16
+2026-09-07,"T3: free, free praise, praise, paid",14
+2026-09-07,"T2: course, engineer, hi, youtube",13
+2026-09-07,"T1: clear, wish, understandable, clear understandable",11
+2026-09-07,"T6: explaining, smart, crisp, crisp smart",4
+2026-09-14,"T0: time, agent, think, new",2395
+2026-09-14,"T5: business, help, build, right",880
+2026-09-14,"T4: chat, gpt, chat gpt, claude",100
+2026-09-14,"T2: course, engineer, hi, youtube",57
+2026-09-14,"T3: free, free praise, praise, paid",57
+2026-09-14,"T1: clear, wish, understandable, clear understandable",48
+2026-09-14,"T6: explaining, smart, crisp, crisp smart",22
+2026-09-21,"T0: time, agent, think, new",1301
+2026-09-21,"T5: business, help, build, right",169
+2026-09-21,"T2: course, engineer, hi, youtube",44
+2026-09-21,"T3: free, free praise, praise, paid",44
+2026-09-21,"T4: chat, gpt, chat gpt, claude",41
 2026-09-21,"T1: clear, wish, understandable, clear understandable",31
-2026-09-21,"T6: explaining, smart, crisp, smart explaining",25
-2026-09-28,"T0: time, agent, think, new",1686
-2026-09-28,"T5: business, help, build, right",189
-2026-09-28,"T2: free, free praise, praise, paid",67
-2026-09-28,"T4: chat, gpt, chat gpt, claude",66
-2026-09-28,"T3: course, engineer, hi, youtube",63
+2026-09-21,"T6: explaining, smart, crisp, crisp smart",25
+2026-09-28,"T0: time, agent, think, new",1709
+2026-09-28,"T5: business, help, build, right",205
+2026-09-28,"T3: free, free praise, praise, paid",66
+2026-09-28,"T4: chat, gpt, chat gpt, claude",64
 2026-09-28,"T1: clear, wish, understandable, clear understandable",46
-2026-09-28,"T6: explaining, smart, crisp, smart explaining",23
-2026-10-05,"T0: time, agent, think, new",1739
-2026-10-05,"T5: business, help, build, right",222
+2026-09-28,"T2: course, engineer, hi, youtube",41
+2026-09-28,"T6: explaining, smart, crisp, crisp smart",24
+2026-10-05,"T0: time, agent, think, new",1736
+2026-10-05,"T5: business, help, build, right",249
 2026-10-05,"T4: chat, gpt, chat gpt, claude",76
-2026-10-05,"T3: course, engineer, hi, youtube",60
-2026-10-05,"T2: free, free praise, praise, paid",44
+2026-10-05,"T2: course, engineer, hi, youtube",46
+2026-10-05,"T3: free, free praise, praise, paid",42
 2026-10-05,"T1: clear, wish, understandable, clear understandable",38
-2026-10-05,"T6: explaining, smart, crisp, smart explaining",27
-2026-10-12,"T0: time, agent, think, new",2159
-2026-10-12,"T5: business, help, build, right",1022
-2026-10-12,"T2: free, free praise, praise, paid",112
-2026-10-12,"T3: course, engineer, hi, youtube",70
-2026-10-12,"T4: chat, gpt, chat gpt, claude",68
+2026-10-05,"T6: explaining, smart, crisp, crisp smart",28
+2026-10-12,"T0: time, agent, think, new",2125
+2026-10-12,"T5: business, help, build, right",1104
+2026-10-12,"T3: free, free praise, praise, paid",89
+2026-10-12,"T4: chat, gpt, chat gpt, claude",66
+2026-10-12,"T2: course, engineer, hi, youtube",58
 2026-10-12,"T1: clear, wish, understandable, clear understandable",39
-2026-10-12,"T6: explaining, smart, crisp, smart explaining",38
-2026-10-19,"T0: time, agent, think, new",1740
-2026-10-19,"T5: business, help, build, right",224
-2026-10-19,"T3: course, engineer, hi, youtube",58
-2026-10-19,"T4: chat, gpt, chat gpt, claude",52
-2026-10-19,"T2: free, free praise, praise, paid",41
+2026-10-12,"T6: explaining, smart, crisp, crisp smart",38
+2026-10-19,"T0: time, agent, think, new",1748
+2026-10-19,"T5: business, help, build, right",247
+2026-10-19,"T4: chat, gpt, chat gpt, claude",51
+2026-10-19,"T2: course, engineer, hi, youtube",49
+2026-10-19,"T3: free, free praise, praise, paid",40
 2026-10-19,"T1: clear, wish, understandable, clear understandable",39
-2026-10-19,"T6: explaining, smart, crisp, smart explaining",23
-2026-10-26,"T0: time, agent, think, new",1743
-2026-10-26,"T5: business, help, build, right",205
-2026-10-26,"T3: course, engineer, hi, youtube",82
-2026-10-26,"T4: chat, gpt, chat gpt, claude",54
-2026-10-26,"T1: clear, wish, understandable, clear understandable",53
-2026-10-26,"T2: free, free praise, praise, paid",38
-2026-10-26,"T6: explaining, smart, crisp, smart explaining",25
-2026-11-02,"T0: time, agent, think, new",1312
-2026-11-02,"T5: business, help, build, right",154
-2026-11-02,"T3: course, engineer, hi, youtube",50
-2026-11-02,"T1: clear, wish, understandable, clear understandable",47
-2026-11-02,"T4: chat, gpt, chat gpt, claude",40
-2026-11-02,"T2: free, free praise, praise, paid",37
-2026-11-02,"T6: explaining, smart, crisp, smart explaining",22
-2026-11-09,"T0: time, agent, think, new",1872
-2026-11-09,"T5: business, help, build, right",698
-2026-11-09,"T3: course, engineer, hi, youtube",127
-2026-11-09,"T2: free, free praise, praise, paid",96
-2026-11-09,"T4: chat, gpt, chat gpt, claude",48
+2026-10-19,"T6: explaining, smart, crisp, crisp smart",24
+2026-10-26,"T0: time, agent, think, new",1751
+2026-10-26,"T5: business, help, build, right",228
+2026-10-26,"T2: course, engineer, hi, youtube",64
+2026-10-26,"T1: clear, wish, understandable, clear understandable",54
+2026-10-26,"T4: chat, gpt, chat gpt, claude",53
+2026-10-26,"T3: free, free praise, praise, paid",37
+2026-10-26,"T6: explaining, smart, crisp, crisp smart",25
+2026-11-02,"T0: time, agent, think, new",1340
+2026-11-02,"T5: business, help, build, right",173
+2026-11-02,"T1: clear, wish, understandable, clear understandable",49
+2026-11-02,"T2: course, engineer, hi, youtube",39
+2026-11-02,"T4: chat, gpt, chat gpt, claude",38
+2026-11-02,"T3: free, free praise, praise, paid",35
+2026-11-02,"T6: explaining, smart, crisp, crisp smart",23
+2026-11-09,"T0: time, agent, think, new",1890
+2026-11-09,"T5: business, help, build, right",760
+2026-11-09,"T2: course, engineer, hi, youtube",91
+2026-11-09,"T3: free, free praise, praise, paid",83
+2026-11-09,"T4: chat, gpt, chat gpt, claude",46
 2026-11-09,"T1: clear, wish, understandable, clear understandable",36
-2026-11-09,"T6: explaining, smart, crisp, smart explaining",30
-2026-11-16,"T0: time, agent, think, new",1565
-2026-11-16,"T5: business, help, build, right",308
-2026-11-16,"T3: course, engineer, hi, youtube",70
-2026-11-16,"T4: chat, gpt, chat gpt, claude",52
-2026-11-16,"T1: clear, wish, understandable, clear understandable",38
-2026-11-16,"T2: free, free praise, praise, paid",37
-2026-11-16,"T6: explaining, smart, crisp, smart explaining",26
-2026-11-23,"T0: time, agent, think, new",1174
-2026-11-23,"T5: business, help, build, right",111
-2026-11-23,"T3: course, engineer, hi, youtube",40
-2026-11-23,"T2: free, free praise, praise, paid",36
-2026-11-23,"T4: chat, gpt, chat gpt, claude",28
-2026-11-23,"T1: clear, wish, understandable, clear understandable",20
-2026-11-23,"T6: explaining, smart, crisp, smart explaining",11
+2026-11-09,"T6: explaining, smart, crisp, crisp smart",28
+2026-11-16,"T0: time, agent, think, new",1590
+2026-11-16,"T5: business, help, build, right",349
+2026-11-16,"T4: chat, gpt, chat gpt, claude",55
+2026-11-16,"T2: course, engineer, hi, youtube",52
+2026-11-16,"T1: clear, wish, understandable, clear understandable",39
+2026-11-16,"T3: free, free praise, praise, paid",34
+2026-11-16,"T6: explaining, smart, crisp, crisp smart",27
+2026-11-23,"T0: time, agent, think, new",1406
+2026-11-23,"T5: business, help, build, right",185
+2026-11-23,"T3: free, free praise, praise, paid",44
+2026-11-23,"T4: chat, gpt, chat gpt, claude",36
+2026-11-23,"T2: course, engineer, hi, youtube",31
+2026-11-23,"T1: clear, wish, understandable, clear understandable",25
+2026-11-23,"T6: explaining, smart, crisp, crisp smart",11
+2026-11-30,"T0: time, agent, think, new",856
+2026-11-30,"T5: business, help, build, right",90
+2026-11-30,"T4: chat, gpt, chat gpt, claude",65
+2026-11-30,"T2: course, engineer, hi, youtube",32
+2026-11-30,"T3: free, free praise, praise, paid",19
+2026-11-30,"T1: clear, wish, understandable, clear understandable",12
+2026-11-30,"T6: explaining, smart, crisp, crisp smart",7

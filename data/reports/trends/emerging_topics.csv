@@ -1,8 +1,8 @@
 ﻿dominant_topic_label,early_share,late_share,change_pct_points
-"T0: time, agent, think, new",0.7134799416946574,0.750310462589258,3.68
-"T3: course, engineer, hi, youtube",0.025286773559794664,0.0336851909344924,0.84
-"T1: clear, wish, understandable, clear understandable",0.016794473667532797,0.01839490841353617,0.16
-"T6: explaining, smart, crisp, smart explaining",0.011661068508777489,0.01063334368208631,-0.1
-"T2: free, free praise, praise, paid",0.025667025793776537,0.023439925488978577,-0.22
-"T4: chat, gpt, chat gpt, claude",0.029913175739907472,0.021887612542688607,-0.8
-"T5: business, help, build, right",0.17719754103555357,0.14164855634895995,-3.55
+"T0: time, agent, think, new",0.7155834186284544,0.7493431855500821,3.38
+"T2: course, engineer, hi, youtube",0.01874360286591607,0.026600985221674877,0.79
+"T1: clear, wish, understandable, clear understandable",0.01586489252814739,0.017980295566502463,0.21
+"T6: explaining, smart, crisp, crisp smart",0.010363357215967246,0.010180623973727421,-0.02
+"T3: free, free praise, praise, paid",0.022070112589559876,0.021264367816091954,-0.08
+"T4: chat, gpt, chat gpt, claude",0.026100307062436028,0.024548440065681444,-0.16
+"T5: business, help, build, right",0.19127430910951893,0.15008210180623974,-4.12

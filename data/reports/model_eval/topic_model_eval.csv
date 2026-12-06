@@ -1,3 +1,3 @@
 ﻿model,family,k,umass_coherence,perplexity
-nmf,topic,7,-0.8688,
-lda,topic,7,-3.154,5714.4
+nmf,topic,7,-0.9519,
+lda,topic,7,-3.0057,5572.9

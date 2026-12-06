@@ -1,29 +1,19 @@
 ﻿week,Keyword,posts
-2026-08-31,AI Agents,114
-2026-08-31,AWS,6
-2026-08-31,Automation,30
-2026-08-31,ChatGPT,60
-2026-08-31,Data Engineering,22
-2026-08-31,Databricks,3
-2026-08-31,Digital Marketing,1
-2026-08-31,SEO,61
-2026-08-31,SaaS,37
-2026-08-31,Startup,19
-2026-09-07,AI Agents,729
-2026-09-07,AWS,96
-2026-09-07,Automation,312
-2026-09-07,ChatGPT,982
-2026-09-07,Data Engineering,220
-2026-09-07,Databricks,78
-2026-09-07,Digital Marketing,114
-2026-09-07,Digital Transformation,25
-2026-09-07,Influencer Marketing,62
-2026-09-07,SEO,225
-2026-09-07,SaaS,162
-2026-09-07,Startup,205
+2026-09-07,AI Agents,306
+2026-09-07,AWS,35
+2026-09-07,Automation,65
+2026-09-07,ChatGPT,119
+2026-09-07,Data Engineering,36
+2026-09-07,Databricks,18
+2026-09-07,Digital Marketing,35
+2026-09-07,Digital Transformation,3
+2026-09-07,Influencer Marketing,27
+2026-09-07,SEO,35
+2026-09-07,SaaS,63
+2026-09-07,Startup,38
 2026-09-14,AI Agents,1209
 2026-09-14,AWS,163
-2026-09-14,Automation,301
+2026-09-14,Automation,308
 2026-09-14,ChatGPT,860
 2026-09-14,Data Engineering,240
 2026-09-14,Databricks,166
@@ -32,22 +22,22 @@
 2026-09-14,Influencer Marketing,109
 2026-09-14,SEO,206
 2026-09-14,SaaS,205
-2026-09-14,Startup,276
+2026-09-14,Startup,280
 2026-09-21,AI Agents,650
 2026-09-21,AWS,152
-2026-09-21,Automation,129
+2026-09-21,Automation,130
 2026-09-21,ChatGPT,421
-2026-09-21,Data Engineering,117
+2026-09-21,Data Engineering,118
 2026-09-21,Databricks,33
 2026-09-21,Digital Marketing,88
 2026-09-21,Digital Transformation,2
 2026-09-21,Influencer Marketing,35
 2026-09-21,SEO,130
-2026-09-21,SaaS,63
-2026-09-21,Startup,191
+2026-09-21,SaaS,67
+2026-09-21,Startup,195
 2026-09-28,AI Agents,439
 2026-09-28,AWS,56
-2026-09-28,Automation,246
+2026-09-28,Automation,251
 2026-09-28,ChatGPT,1110
 2026-09-28,Data Engineering,85
 2026-09-28,Databricks,40
@@ -55,11 +45,11 @@
 2026-09-28,Digital Transformation,2
 2026-09-28,Influencer Marketing,83
 2026-09-28,SEO,195
-2026-09-28,SaaS,73
-2026-09-28,Startup,143
+2026-09-28,SaaS,74
+2026-09-28,Startup,147
 2026-10-05,AI Agents,412
 2026-10-05,AWS,74
-2026-10-05,Automation,391
+2026-10-05,Automation,396
 2026-10-05,ChatGPT,920
 2026-10-05,Data Engineering,50
 2026-10-05,Databricks,49
@@ -67,35 +57,35 @@
 2026-10-05,Digital Transformation,1
 2026-10-05,Influencer Marketing,80
 2026-10-05,SEO,299
-2026-10-05,SaaS,103
-2026-10-05,Startup,312
+2026-10-05,SaaS,105
+2026-10-05,Startup,316
 2026-10-12,AI Agents,706
 2026-10-12,AWS,298
-2026-10-12,Automation,361
+2026-10-12,Automation,367
 2026-10-12,ChatGPT,665
 2026-10-12,Data Engineering,210
 2026-10-12,Databricks,206
 2026-10-12,Digital Marketing,167
-2026-10-12,Digital Transformation,168
+2026-10-12,Digital Transformation,169
 2026-10-12,Influencer Marketing,283
 2026-10-12,SEO,434
 2026-10-12,SaaS,247
-2026-10-12,Startup,285
+2026-10-12,Startup,288
 2026-10-19,AI Agents,865
 2026-10-19,AWS,80
-2026-10-19,Automation,198
+2026-10-19,Automation,209
 2026-10-19,ChatGPT,612
 2026-10-19,Data Engineering,89
 2026-10-19,Databricks,39
 2026-10-19,Digital Marketing,38
 2026-10-19,Digital Transformation,2
-2026-10-19,Influencer Marketing,149
+2026-10-19,Influencer Marketing,150
 2026-10-19,SEO,95
-2026-10-19,SaaS,317
-2026-10-19,Startup,69
+2026-10-19,SaaS,318
+2026-10-19,Startup,74
 2026-10-26,AI Agents,721
 2026-10-26,AWS,117
-2026-10-26,Automation,154
+2026-10-26,Automation,167
 2026-10-26,ChatGPT,760
 2026-10-26,Data Engineering,107
 2026-10-26,Databricks,41
@@ -103,52 +93,64 @@
 2026-10-26,Digital Transformation,1
 2026-10-26,Influencer Marketing,142
 2026-10-26,SEO,173
-2026-10-26,SaaS,236
-2026-10-26,Startup,99
-2026-11-02,AI Agents,285
+2026-10-26,SaaS,237
+2026-10-26,Startup,102
+2026-11-02,AI Agents,287
 2026-11-02,AWS,31
-2026-11-02,Automation,146
+2026-11-02,Automation,156
 2026-11-02,ChatGPT,594
-2026-11-02,Data Engineering,81
+2026-11-02,Data Engineering,82
 2026-11-02,Databricks,114
 2026-11-02,Digital Marketing,42
 2026-11-02,Digital Transformation,3
 2026-11-02,Influencer Marketing,45
 2026-11-02,SEO,86
-2026-11-02,SaaS,346
-2026-11-02,Startup,138
-2026-11-09,AI Agents,600
-2026-11-09,AWS,179
-2026-11-09,Automation,293
-2026-11-09,ChatGPT,431
+2026-11-02,SaaS,365
+2026-11-02,Startup,144
+2026-11-09,AI Agents,603
+2026-11-09,AWS,180
+2026-11-09,Automation,303
+2026-11-09,ChatGPT,432
 2026-11-09,Data Engineering,152
 2026-11-09,Databricks,212
 2026-11-09,Digital Marketing,187
 2026-11-09,Digital Transformation,102
-2026-11-09,Influencer Marketing,254
-2026-11-09,SEO,226
-2026-11-09,SaaS,394
-2026-11-09,Startup,216
-2026-11-16,AI Agents,743
+2026-11-09,Influencer Marketing,255
+2026-11-09,SEO,228
+2026-11-09,SaaS,406
+2026-11-09,Startup,217
+2026-11-16,AI Agents,748
 2026-11-16,AWS,47
-2026-11-16,Automation,208
-2026-11-16,ChatGPT,455
+2026-11-16,Automation,214
+2026-11-16,ChatGPT,487
 2026-11-16,Data Engineering,48
-2026-11-16,Databricks,141
+2026-11-16,Databricks,142
 2026-11-16,Digital Marketing,55
 2026-11-16,Digital Transformation,24
 2026-11-16,Influencer Marketing,62
-2026-11-16,SEO,142
-2026-11-16,SaaS,267
-2026-11-16,Startup,187
-2026-11-23,AI Agents,726
-2026-11-23,AWS,12
-2026-11-23,Automation,99
-2026-11-23,ChatGPT,273
-2026-11-23,Data Engineering,33
-2026-11-23,Databricks,17
-2026-11-23,Digital Marketing,19
-2026-11-23,Influencer Marketing,50
-2026-11-23,SEO,76
-2026-11-23,SaaS,89
-2026-11-23,Startup,198
+2026-11-16,SEO,146
+2026-11-16,SaaS,285
+2026-11-16,Startup,190
+2026-11-23,AI Agents,820
+2026-11-23,AWS,13
+2026-11-23,Automation,180
+2026-11-23,ChatGPT,386
+2026-11-23,Data Engineering,34
+2026-11-23,Databricks,18
+2026-11-23,Digital Marketing,20
+2026-11-23,Influencer Marketing,54
+2026-11-23,SEO,125
+2026-11-23,SaaS,99
+2026-11-23,Startup,213
+2026-11-30,AI Agents,374
+2026-11-30,AWS,123
+2026-11-30,Automation,69
+2026-11-30,ChatGPT,468
+2026-11-30,Data Engineering,74
+2026-11-30,Databricks,5
+2026-11-30,Digital Marketing,15
+2026-11-30,Digital Transformation,1
+2026-11-30,Influencer Marketing,8
+2026-11-30,SEO,14
+2026-11-30,SaaS,66
+2026-11-30,Startup,38
