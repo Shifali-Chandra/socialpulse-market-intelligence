@@ -1,104 +1,105 @@
 ﻿week,dominant_topic_label,posts
-2026-09-14,"T0: agent, new, think, does",242
-2026-09-14,"T5: business, help, build, right",25
-2026-09-14,"T4: free, free praise, praise, paid",10
-2026-09-14,"T1: clear, wish, understandable, clear understandable",9
-2026-09-14,"T6: time, real, long, real time",9
-2026-09-14,"T3: chat, gpt, chat gpt, voice",8
-2026-09-14,"T2: course, engineer, hi, youtube",6
-2026-09-21,"T0: agent, new, think, does",1246
-2026-09-21,"T5: business, help, build, right",180
-2026-09-21,"T6: time, real, long, real time",84
-2026-09-21,"T4: free, free praise, praise, paid",48
-2026-09-21,"T2: course, engineer, hi, youtube",44
-2026-09-21,"T3: chat, gpt, chat gpt, voice",36
-2026-09-21,"T1: clear, wish, understandable, clear understandable",31
-2026-09-21,"T7: explaining, smart, crisp, smart explaining",24
-2026-09-28,"T0: agent, new, think, does",1631
-2026-09-28,"T5: business, help, build, right",221
-2026-09-28,"T6: time, real, long, real time",92
-2026-09-28,"T4: free, free praise, praise, paid",72
-2026-09-28,"T3: chat, gpt, chat gpt, voice",67
-2026-09-28,"T2: course, engineer, hi, youtube",48
-2026-09-28,"T1: clear, wish, understandable, clear understandable",46
-2026-09-28,"T7: explaining, smart, crisp, smart explaining",23
-2026-10-05,"T0: agent, new, think, does",1657
-2026-10-05,"T5: business, help, build, right",286
-2026-10-05,"T6: time, real, long, real time",93
-2026-10-05,"T3: chat, gpt, chat gpt, voice",72
-2026-10-05,"T2: course, engineer, hi, youtube",48
-2026-10-05,"T4: free, free praise, praise, paid",48
-2026-10-05,"T1: clear, wish, understandable, clear understandable",37
-2026-10-05,"T7: explaining, smart, crisp, smart explaining",28
-2026-10-12,"T0: agent, new, think, does",1919
-2026-10-12,"T5: business, help, build, right",1148
-2026-10-12,"T6: time, real, long, real time",189
-2026-10-12,"T4: free, free praise, praise, paid",125
-2026-10-12,"T3: chat, gpt, chat gpt, voice",68
-2026-10-12,"T2: course, engineer, hi, youtube",55
-2026-10-12,"T7: explaining, smart, crisp, smart explaining",41
-2026-10-12,"T1: clear, wish, understandable, clear understandable",40
-2026-10-19,"T0: agent, new, think, does",1677
-2026-10-19,"T5: business, help, build, right",281
-2026-10-19,"T6: time, real, long, real time",87
-2026-10-19,"T3: chat, gpt, chat gpt, voice",56
-2026-10-19,"T4: free, free praise, praise, paid",46
-2026-10-19,"T2: course, engineer, hi, youtube",43
-2026-10-19,"T1: clear, wish, understandable, clear understandable",38
-2026-10-19,"T7: explaining, smart, crisp, smart explaining",23
-2026-10-26,"T0: agent, new, think, does",1680
-2026-10-26,"T5: business, help, build, right",246
-2026-10-26,"T6: time, real, long, real time",90
-2026-10-26,"T2: course, engineer, hi, youtube",78
-2026-10-26,"T3: chat, gpt, chat gpt, voice",54
-2026-10-26,"T1: clear, wish, understandable, clear understandable",53
-2026-10-26,"T4: free, free praise, praise, paid",44
-2026-10-26,"T7: explaining, smart, crisp, smart explaining",24
-2026-11-02,"T0: agent, new, think, does",1314
-2026-11-02,"T5: business, help, build, right",201
-2026-11-02,"T6: time, real, long, real time",93
-2026-11-02,"T1: clear, wish, understandable, clear understandable",49
-2026-11-02,"T2: course, engineer, hi, youtube",43
-2026-11-02,"T4: free, free praise, praise, paid",43
-2026-11-02,"T3: chat, gpt, chat gpt, voice",39
-2026-11-02,"T7: explaining, smart, crisp, smart explaining",22
-2026-11-09,"T0: agent, new, think, does",1728
-2026-11-09,"T5: business, help, build, right",818
-2026-11-09,"T6: time, real, long, real time",160
-2026-11-09,"T4: free, free praise, praise, paid",119
-2026-11-09,"T2: course, engineer, hi, youtube",90
-2026-11-09,"T3: chat, gpt, chat gpt, voice",52
-2026-11-09,"T1: clear, wish, understandable, clear understandable",35
-2026-11-09,"T7: explaining, smart, crisp, smart explaining",28
-2026-11-16,"T0: agent, new, think, does",1520
-2026-11-16,"T5: business, help, build, right",385
-2026-11-16,"T6: time, real, long, real time",120
-2026-11-16,"T3: chat, gpt, chat gpt, voice",57
-2026-11-16,"T2: course, engineer, hi, youtube",56
-2026-11-16,"T4: free, free praise, praise, paid",49
-2026-11-16,"T1: clear, wish, understandable, clear understandable",35
-2026-11-16,"T7: explaining, smart, crisp, smart explaining",27
-2026-11-23,"T0: agent, new, think, does",1400
-2026-11-23,"T5: business, help, build, right",217
-2026-11-23,"T6: time, real, long, real time",84
-2026-11-23,"T4: free, free praise, praise, paid",53
-2026-11-23,"T3: chat, gpt, chat gpt, voice",47
-2026-11-23,"T2: course, engineer, hi, youtube",35
-2026-11-23,"T1: clear, wish, understandable, clear understandable",22
-2026-11-23,"T7: explaining, smart, crisp, smart explaining",12
-2026-11-30,"T0: agent, new, think, does",1058
-2026-11-30,"T5: business, help, build, right",151
-2026-11-30,"T3: chat, gpt, chat gpt, voice",90
-2026-11-30,"T6: time, real, long, real time",78
-2026-11-30,"T2: course, engineer, hi, youtube",44
-2026-11-30,"T4: free, free praise, praise, paid",40
-2026-11-30,"T1: clear, wish, understandable, clear understandable",16
-2026-11-30,"T7: explaining, smart, crisp, smart explaining",6
-2026-12-07,"T0: agent, new, think, does",1441
-2026-12-07,"T5: business, help, build, right",236
-2026-12-07,"T6: time, real, long, real time",107
+2026-09-21,"T0: agent, new, think, does",190
+2026-09-21,"T5: business, build, help, right",46
+2026-09-21,"T6: time, real, long, real time",12
+2026-09-21,"T2: course, engineer, hi, start",9
+2026-09-21,"T4: free, free praise, praise, paid",5
+2026-09-21,"T7: explaining, smart, crisp, explaining necessary",5
+2026-09-21,"T1: clear, wish, understandable, clear understandable",4
+2026-09-21,"T3: chat, gpt, chat gpt, voice",3
+2026-09-28,"T0: agent, new, think, does",1599
+2026-09-28,"T5: business, build, help, right",286
+2026-09-28,"T6: time, real, long, real time",94
+2026-09-28,"T4: free, free praise, praise, paid",76
+2026-09-28,"T2: course, engineer, hi, start",68
+2026-09-28,"T3: chat, gpt, chat gpt, voice",56
+2026-09-28,"T1: clear, wish, understandable, clear understandable",49
+2026-09-28,"T7: explaining, smart, crisp, explaining necessary",25
+2026-10-05,"T0: agent, new, think, does",1622
+2026-10-05,"T5: business, build, help, right",357
+2026-10-05,"T6: time, real, long, real time",95
+2026-10-05,"T3: chat, gpt, chat gpt, voice",62
+2026-10-05,"T2: course, engineer, hi, start",55
+2026-10-05,"T4: free, free praise, praise, paid",52
+2026-10-05,"T1: clear, wish, understandable, clear understandable",40
+2026-10-05,"T7: explaining, smart, crisp, explaining necessary",29
+2026-10-12,"T0: agent, new, think, does",1791
+2026-10-12,"T5: business, build, help, right",1332
+2026-10-12,"T6: time, real, long, real time",182
+2026-10-12,"T4: free, free praise, praise, paid",129
+2026-10-12,"T2: course, engineer, hi, start",66
+2026-10-12,"T3: chat, gpt, chat gpt, voice",63
+2026-10-12,"T7: explaining, smart, crisp, explaining necessary",41
+2026-10-12,"T1: clear, wish, understandable, clear understandable",39
+2026-10-19,"T0: agent, new, think, does",1650
+2026-10-19,"T5: business, build, help, right",348
+2026-10-19,"T6: time, real, long, real time",84
+2026-10-19,"T2: course, engineer, hi, start",57
+2026-10-19,"T3: chat, gpt, chat gpt, voice",48
+2026-10-19,"T4: free, free praise, praise, paid",48
+2026-10-19,"T1: clear, wish, understandable, clear understandable",41
+2026-10-19,"T7: explaining, smart, crisp, explaining necessary",24
+2026-10-26,"T0: agent, new, think, does",1629
+2026-10-26,"T5: business, build, help, right",338
+2026-10-26,"T6: time, real, long, real time",91
+2026-10-26,"T2: course, engineer, hi, start",83
+2026-10-26,"T1: clear, wish, understandable, clear understandable",54
+2026-10-26,"T4: free, free praise, praise, paid",54
+2026-10-26,"T3: chat, gpt, chat gpt, voice",51
+2026-10-26,"T7: explaining, smart, crisp, explaining necessary",25
+2026-11-02,"T0: agent, new, think, does",1290
+2026-11-02,"T5: business, build, help, right",270
+2026-11-02,"T6: time, real, long, real time",95
+2026-11-02,"T2: course, engineer, hi, start",51
+2026-11-02,"T1: clear, wish, understandable, clear understandable",50
+2026-11-02,"T4: free, free praise, praise, paid",46
+2026-11-02,"T3: chat, gpt, chat gpt, voice",30
+2026-11-02,"T7: explaining, smart, crisp, explaining necessary",21
+2026-11-09,"T0: agent, new, think, does",1589
+2026-11-09,"T5: business, build, help, right",987
+2026-11-09,"T6: time, real, long, real time",146
+2026-11-09,"T4: free, free praise, praise, paid",134
+2026-11-09,"T2: course, engineer, hi, start",108
+2026-11-09,"T3: chat, gpt, chat gpt, voice",49
+2026-11-09,"T1: clear, wish, understandable, clear understandable",36
+2026-11-09,"T7: explaining, smart, crisp, explaining necessary",29
+2026-11-16,"T0: agent, new, think, does",1477
+2026-11-16,"T5: business, build, help, right",473
+2026-11-16,"T6: time, real, long, real time",121
+2026-11-16,"T2: course, engineer, hi, start",59
+2026-11-16,"T4: free, free praise, praise, paid",58
+2026-11-16,"T3: chat, gpt, chat gpt, voice",54
+2026-11-16,"T1: clear, wish, understandable, clear understandable",37
+2026-11-16,"T7: explaining, smart, crisp, explaining necessary",30
+2026-11-23,"T0: agent, new, think, does",1434
+2026-11-23,"T5: business, build, help, right",278
+2026-11-23,"T6: time, real, long, real time",90
+2026-11-23,"T4: free, free praise, praise, paid",62
+2026-11-23,"T2: course, engineer, hi, start",54
+2026-11-23,"T3: chat, gpt, chat gpt, voice",39
+2026-11-23,"T1: clear, wish, understandable, clear understandable",24
+2026-11-23,"T7: explaining, smart, crisp, explaining necessary",13
+2026-11-30,"T0: agent, new, think, does",1145
+2026-11-30,"T5: business, build, help, right",189
+2026-11-30,"T3: chat, gpt, chat gpt, voice",84
+2026-11-30,"T6: time, real, long, real time",84
+2026-11-30,"T4: free, free praise, praise, paid",81
+2026-11-30,"T2: course, engineer, hi, start",53
+2026-11-30,"T1: clear, wish, understandable, clear understandable",18
+2026-11-30,"T7: explaining, smart, crisp, explaining necessary",7
+2026-12-07,"T0: agent, new, think, does",1718
+2026-12-07,"T5: business, build, help, right",389
+2026-12-07,"T6: time, real, long, real time",129
 2026-12-07,"T3: chat, gpt, chat gpt, voice",63
-2026-12-07,"T4: free, free praise, praise, paid",46
-2026-12-07,"T2: course, engineer, hi, youtube",31
-2026-12-07,"T1: clear, wish, understandable, clear understandable",26
-2026-12-07,"T7: explaining, smart, crisp, smart explaining",20
+2026-12-07,"T4: free, free praise, praise, paid",62
+2026-12-07,"T2: course, engineer, hi, start",52
+2026-12-07,"T1: clear, wish, understandable, clear understandable",33
+2026-12-07,"T7: explaining, smart, crisp, explaining necessary",21
+2026-12-14,"T0: agent, new, think, does",2031
+2026-12-14,"T5: business, build, help, right",347
+2026-12-14,"T6: time, real, long, real time",124
+2026-12-14,"T3: chat, gpt, chat gpt, voice",69
+2026-12-14,"T4: free, free praise, praise, paid",62
+2026-12-14,"T2: course, engineer, hi, start",51
+2026-12-14,"T1: clear, wish, understandable, clear understandable",39
+2026-12-14,"T7: explaining, smart, crisp, explaining necessary",18

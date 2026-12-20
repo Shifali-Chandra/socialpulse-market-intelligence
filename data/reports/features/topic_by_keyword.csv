@@ -1,97 +1,97 @@
 ﻿Keyword,dominant_topic_label,count
-AI Agents,"T0: agent, new, think, does",11198
-AI Agents,"T5: business, help, build, right",1464
-AI Agents,"T6: time, real, long, real time",750
-AI Agents,"T4: free, free praise, praise, paid",336
-AI Agents,"T1: clear, wish, understandable, clear understandable",228
-AI Agents,"T7: explaining, smart, crisp, smart explaining",210
-AI Agents,"T2: course, engineer, hi, youtube",206
-AI Agents,"T3: chat, gpt, chat gpt, voice",157
-AWS,"T0: agent, new, think, does",2600
-AWS,"T5: business, help, build, right",951
-AWS,"T2: course, engineer, hi, youtube",307
-AWS,"T4: free, free praise, praise, paid",183
-AWS,"T6: time, real, long, real time",173
-AWS,"T1: clear, wish, understandable, clear understandable",92
-AWS,"T7: explaining, smart, crisp, smart explaining",33
-AWS,"T3: chat, gpt, chat gpt, voice",11
-Automation,"T0: agent, new, think, does",4986
-Automation,"T5: business, help, build, right",1322
-Automation,"T6: time, real, long, real time",431
-Automation,"T2: course, engineer, hi, youtube",296
-Automation,"T4: free, free praise, praise, paid",273
-Automation,"T1: clear, wish, understandable, clear understandable",112
-Automation,"T7: explaining, smart, crisp, smart explaining",77
-Automation,"T3: chat, gpt, chat gpt, voice",35
-ChatGPT,"T0: agent, new, think, does",11028
-ChatGPT,"T3: chat, gpt, chat gpt, voice",1394
-ChatGPT,"T5: business, help, build, right",1102
-ChatGPT,"T6: time, real, long, real time",633
-ChatGPT,"T4: free, free praise, praise, paid",290
-ChatGPT,"T2: course, engineer, hi, youtube",151
-ChatGPT,"T1: clear, wish, understandable, clear understandable",131
-ChatGPT,"T7: explaining, smart, crisp, smart explaining",130
-Data Engineering,"T0: agent, new, think, does",2609
-Data Engineering,"T5: business, help, build, right",770
-Data Engineering,"T2: course, engineer, hi, youtube",397
-Data Engineering,"T6: time, real, long, real time",307
-Data Engineering,"T4: free, free praise, praise, paid",111
-Data Engineering,"T1: clear, wish, understandable, clear understandable",60
-Data Engineering,"T7: explaining, smart, crisp, smart explaining",27
-Data Engineering,"T3: chat, gpt, chat gpt, voice",15
-Databricks,"T0: agent, new, think, does",2097
-Databricks,"T5: business, help, build, right",584
-Databricks,"T6: time, real, long, real time",205
-Databricks,"T2: course, engineer, hi, youtube",184
-Databricks,"T4: free, free praise, praise, paid",113
-Databricks,"T1: clear, wish, understandable, clear understandable",65
-Databricks,"T7: explaining, smart, crisp, smart explaining",29
-Databricks,"T3: chat, gpt, chat gpt, voice",12
-Digital Marketing,"T0: agent, new, think, does",1709
-Digital Marketing,"T5: business, help, build, right",1399
-Digital Marketing,"T2: course, engineer, hi, youtube",331
-Digital Marketing,"T4: free, free praise, praise, paid",132
-Digital Marketing,"T6: time, real, long, real time",126
-Digital Marketing,"T1: clear, wish, understandable, clear understandable",81
-Digital Marketing,"T7: explaining, smart, crisp, smart explaining",34
-Digital Marketing,"T3: chat, gpt, chat gpt, voice",15
-Digital Transformation,"T5: business, help, build, right",850
-Digital Transformation,"T0: agent, new, think, does",353
-Digital Transformation,"T6: time, real, long, real time",91
-Digital Transformation,"T1: clear, wish, understandable, clear understandable",21
-Digital Transformation,"T4: free, free praise, praise, paid",21
-Digital Transformation,"T2: course, engineer, hi, youtube",16
-Digital Transformation,"T7: explaining, smart, crisp, smart explaining",11
+AI Agents,"T0: agent, new, think, does",11698
+AI Agents,"T5: business, build, help, right",1926
+AI Agents,"T6: time, real, long, real time",792
+AI Agents,"T4: free, free praise, praise, paid",429
+AI Agents,"T1: clear, wish, understandable, clear understandable",264
+AI Agents,"T2: course, engineer, hi, start",246
+AI Agents,"T7: explaining, smart, crisp, explaining necessary",221
+AI Agents,"T3: chat, gpt, chat gpt, voice",160
+AWS,"T0: agent, new, think, does",2339
+AWS,"T5: business, build, help, right",1369
+AWS,"T2: course, engineer, hi, start",301
+AWS,"T4: free, free praise, praise, paid",193
+AWS,"T6: time, real, long, real time",172
+AWS,"T1: clear, wish, understandable, clear understandable",97
+AWS,"T7: explaining, smart, crisp, explaining necessary",35
+AWS,"T3: chat, gpt, chat gpt, voice",16
+Automation,"T0: agent, new, think, does",5039
+Automation,"T5: business, build, help, right",1608
+Automation,"T6: time, real, long, real time",440
+Automation,"T2: course, engineer, hi, start",356
+Automation,"T4: free, free praise, praise, paid",312
+Automation,"T1: clear, wish, understandable, clear understandable",122
+Automation,"T7: explaining, smart, crisp, explaining necessary",86
+Automation,"T3: chat, gpt, chat gpt, voice",23
+ChatGPT,"T0: agent, new, think, does",11955
+ChatGPT,"T5: business, build, help, right",1473
+ChatGPT,"T3: chat, gpt, chat gpt, voice",1349
+ChatGPT,"T6: time, real, long, real time",681
+ChatGPT,"T4: free, free praise, praise, paid",339
+ChatGPT,"T2: course, engineer, hi, start",231
+ChatGPT,"T1: clear, wish, understandable, clear understandable",142
+ChatGPT,"T7: explaining, smart, crisp, explaining necessary",140
+Data Engineering,"T0: agent, new, think, does",2122
+Data Engineering,"T5: business, build, help, right",1240
+Data Engineering,"T2: course, engineer, hi, start",488
+Data Engineering,"T6: time, real, long, real time",302
+Data Engineering,"T4: free, free praise, praise, paid",126
+Data Engineering,"T1: clear, wish, understandable, clear understandable",65
+Data Engineering,"T7: explaining, smart, crisp, explaining necessary",29
+Data Engineering,"T3: chat, gpt, chat gpt, voice",14
+Databricks,"T0: agent, new, think, does",1786
+Databricks,"T5: business, build, help, right",942
+Databricks,"T6: time, real, long, real time",202
+Databricks,"T2: course, engineer, hi, start",196
+Databricks,"T4: free, free praise, praise, paid",122
+Databricks,"T1: clear, wish, understandable, clear understandable",70
+Databricks,"T7: explaining, smart, crisp, explaining necessary",29
+Databricks,"T3: chat, gpt, chat gpt, voice",11
+Digital Marketing,"T5: business, build, help, right",1629
+Digital Marketing,"T0: agent, new, think, does",1621
+Digital Marketing,"T2: course, engineer, hi, start",418
+Digital Marketing,"T4: free, free praise, praise, paid",167
+Digital Marketing,"T6: time, real, long, real time",131
+Digital Marketing,"T1: clear, wish, understandable, clear understandable",92
+Digital Marketing,"T7: explaining, smart, crisp, explaining necessary",36
+Digital Marketing,"T3: chat, gpt, chat gpt, voice",16
+Digital Transformation,"T5: business, build, help, right",933
+Digital Transformation,"T0: agent, new, think, does",313
+Digital Transformation,"T6: time, real, long, real time",83
+Digital Transformation,"T1: clear, wish, understandable, clear understandable",22
+Digital Transformation,"T4: free, free praise, praise, paid",22
+Digital Transformation,"T2: course, engineer, hi, start",17
+Digital Transformation,"T7: explaining, smart, crisp, explaining necessary",11
 Digital Transformation,"T3: chat, gpt, chat gpt, voice",2
-Influencer Marketing,"T0: agent, new, think, does",1690
-Influencer Marketing,"T5: business, help, build, right",1412
-Influencer Marketing,"T6: time, real, long, real time",129
-Influencer Marketing,"T4: free, free praise, praise, paid",112
-Influencer Marketing,"T2: course, engineer, hi, youtube",92
-Influencer Marketing,"T1: clear, wish, understandable, clear understandable",50
-Influencer Marketing,"T7: explaining, smart, crisp, smart explaining",26
-Influencer Marketing,"T3: chat, gpt, chat gpt, voice",5
-SEO,"T0: agent, new, think, does",2346
-SEO,"T5: business, help, build, right",1410
-SEO,"T1: clear, wish, understandable, clear understandable",500
-SEO,"T4: free, free praise, praise, paid",229
-SEO,"T7: explaining, smart, crisp, smart explaining",208
-SEO,"T2: course, engineer, hi, youtube",178
-SEO,"T6: time, real, long, real time",132
-SEO,"T3: chat, gpt, chat gpt, voice",30
-SaaS,"T0: agent, new, think, does",3419
-SaaS,"T5: business, help, build, right",1330
-SaaS,"T6: time, real, long, real time",325
-SaaS,"T4: free, free praise, praise, paid",181
-SaaS,"T2: course, engineer, hi, youtube",108
-SaaS,"T1: clear, wish, understandable, clear understandable",55
-SaaS,"T7: explaining, smart, crisp, smart explaining",39
-SaaS,"T3: chat, gpt, chat gpt, voice",34
-Startup,"T0: agent, new, think, does",4610
-Startup,"T5: business, help, build, right",1343
-Startup,"T6: time, real, long, real time",295
-Startup,"T1: clear, wish, understandable, clear understandable",142
-Startup,"T2: course, engineer, hi, youtube",111
-Startup,"T4: free, free praise, praise, paid",107
-Startup,"T7: explaining, smart, crisp, smart explaining",56
-Startup,"T3: chat, gpt, chat gpt, voice",47
+Influencer Marketing,"T0: agent, new, think, does",1600
+Influencer Marketing,"T5: business, build, help, right",1539
+Influencer Marketing,"T6: time, real, long, real time",130
+Influencer Marketing,"T4: free, free praise, praise, paid",124
+Influencer Marketing,"T2: course, engineer, hi, start",103
+Influencer Marketing,"T1: clear, wish, understandable, clear understandable",51
+Influencer Marketing,"T7: explaining, smart, crisp, explaining necessary",26
+Influencer Marketing,"T3: chat, gpt, chat gpt, voice",3
+SEO,"T0: agent, new, think, does",2316
+SEO,"T5: business, build, help, right",1581
+SEO,"T1: clear, wish, understandable, clear understandable",509
+SEO,"T4: free, free praise, praise, paid",252
+SEO,"T7: explaining, smart, crisp, explaining necessary",212
+SEO,"T2: course, engineer, hi, start",201
+SEO,"T6: time, real, long, real time",131
+SEO,"T3: chat, gpt, chat gpt, voice",27
+SaaS,"T0: agent, new, think, does",3276
+SaaS,"T5: business, build, help, right",1637
+SaaS,"T6: time, real, long, real time",319
+SaaS,"T4: free, free praise, praise, paid",196
+SaaS,"T2: course, engineer, hi, start",141
+SaaS,"T1: clear, wish, understandable, clear understandable",59
+SaaS,"T7: explaining, smart, crisp, explaining necessary",39
+SaaS,"T3: chat, gpt, chat gpt, voice",28
+Startup,"T0: agent, new, think, does",4663
+Startup,"T5: business, build, help, right",1723
+Startup,"T6: time, real, long, real time",306
+Startup,"T1: clear, wish, understandable, clear understandable",153
+Startup,"T2: course, engineer, hi, start",149
+Startup,"T4: free, free praise, praise, paid",117
+Startup,"T7: explaining, smart, crisp, explaining necessary",56
+Startup,"T3: chat, gpt, chat gpt, voice",33
