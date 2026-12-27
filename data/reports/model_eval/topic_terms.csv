@@ -1,7 +1,7 @@
 ﻿topic_id,rank,term
 0,1,agent
-0,2,new
-0,3,think
+0,2,think
+0,3,new
 0,4,does
 0,5,claude
 0,6,better
@@ -19,26 +19,26 @@
 1,8,brief clear
 1,9,clear brief
 1,10,brief
-2,1,course
-2,2,engineer
-2,3,hi
-2,4,start
-2,5,youtube
-2,6,complete
-2,7,sql
-2,8,pls
-2,9,python
-2,10,azure
-3,1,chat
-3,2,gpt
-3,3,chat gpt
-3,4,voice
-3,5,gemini
-3,6,mastery
-3,7,claude
-3,8,app
-3,9,ask
-3,10,codex
+2,1,chat
+2,2,gpt
+2,3,chat gpt
+2,4,gemini
+2,5,voice
+2,6,mastery
+2,7,claude
+2,8,ask
+2,9,app
+2,10,codex
+3,1,course
+3,2,engineer
+3,3,hi
+3,4,start
+3,5,youtube
+3,6,complete
+3,7,python
+3,8,sql
+3,9,pls
+3,10,beginners
 4,1,free
 4,2,free praise
 4,3,praise
@@ -46,25 +46,25 @@
 4,5,courses
 4,6,guide
 4,7,month
-4,8,link
-4,9,pay
+4,8,pay
+4,9,link
 4,10,try
 5,1,business
 5,2,build
 5,3,help
-5,4,right
-5,5,real
+5,4,real
+5,5,right
 5,6,growth
 5,7,brand
 5,8,digitalmarketing
 5,9,grow
-5,10,website
+5,10,start
 6,1,time
 6,2,real
 6,3,long
 6,4,real time
-6,5,waste
-6,6,long time
+6,5,long time
+6,6,waste
 6,7,waste time
 6,8,save time
 6,9,save
@@ -73,9 +73,9 @@
 7,2,smart
 7,3,crisp
 7,4,explaining necessary
-7,5,smart explaining
+7,5,necessary sufficient
 7,6,crisp smart
-7,7,necessary sufficient
+7,7,smart explaining
 7,8,sufficient
 7,9,necessary
 7,10,clearly

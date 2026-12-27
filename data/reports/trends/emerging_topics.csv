@@ -1,9 +1,9 @@
 ﻿dominant_topic_label,early_share,late_share,change_pct_points
-"T0: agent, new, think, does",0.6530460120620722,0.6592402961322908,0.62
-"T6: time, real, long, real time",0.0434370129430101,0.048847990036670584,0.54
-"T4: free, free praise, praise, paid",0.027376838110727112,0.03217325122811873,0.48
-"T3: chat, gpt, chat gpt, voice",0.021142508639967472,0.024839133743859407,0.37
-"T2: course, engineer, hi, start",0.026157077996882834,0.0262921192831938,0.01
-"T7: explaining, smart, crisp, explaining necessary",0.011452192179982381,0.0082335847228949,-0.32
-"T1: clear, wish, understandable, clear understandable",0.018160872806125907,0.013561198367121012,-0.46
-"T5: business, build, help, right",0.19922748526123196,0.1868124264858507,-1.24
+"T0: agent, think, new, does",0.5937520423501732,0.6789598108747045,8.52
+"T2: chat, gpt, chat gpt, gemini",0.02065224495131037,0.02695035460992908,0.63
+"T6: time, real, long, real time",0.043657277302137115,0.0480918608578183,0.44
+"T4: free, free praise, praise, paid",0.028102738383112214,0.026747720364741642,-0.14
+"T7: explaining, smart, crisp, explaining necessary",0.011241095353244886,0.008713272543059777,-0.25
+"T1: clear, wish, understandable, clear understandable",0.017580550290830665,0.01458966565349544,-0.3
+"T3: course, engineer, hi, start",0.029409842493954643,0.02607227288078352,-0.33
+"T5: business, build, help, real",0.25560420887523694,0.16987504221546776,-8.57
